@@ -1,0 +1,269 @@
+* {
+  font-family: monospace;
+  color: aliceblue;
+  border-radius: 18px;
+  border-color: yellow;
+  margin: 0px auto;
+}
+/*-----------------container or wrapper------------------------*/
+#wrapper {
+  background-image: url("https://images.pexels.com/photos/339119/pexels-photo-339119.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  height: 1100px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+}
+/*----------------heading or header-------------------------*/
+
+#header {
+  background-color: rgba(62, 71, 78, 0.3); /*semi transparent*/
+  backdrop-filter: blur(10px);
+  margin-top: 10px;
+  height: 90px;
+  width: 96%;
+  border: 1.5px dashed rgb(230, 230, 212);
+  font-size: 25px;
+  font-weight: bold;
+  line-height: 96px;
+  text-indent: 45px;
+  box-sizing: border-box;
+}
+/*-------------heading font ----------------------------*/
+
+h1 {
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+/*---------------navigation bar--------------------------*/
+
+#navbar {
+  height: 50px;
+  width: 96%;
+  border: 1px dashed wheat;
+  background-color: rgba(62, 71, 78, 0.3); /*semi transparent*/
+  backdrop-filter: blur(10px);
+  font-size: 25px;
+  line-height: 24px; /*important---------------*/
+  border-radius: 24px;
+  box-sizing: border-box;
+  display: flex;
+  flex-wrap: wrap;
+}
+/*-----------------links in navigation bar------------------------*/
+
+.links {
+  text-decoration: none;
+  color: whitesmoke;
+  border-radius: 10px;
+  font-size: 16px;
+  height: 30px;
+  width: 120px;
+  background-color: rgb(59, 4, 110);
+  margin-top: 10px;
+  padding-left: 18px;
+  margin-left: 20px;
+  margin-right: 25px;
+  box-sizing: border-box;
+}
+/*------------hover effect in navigation bar-----------------------------*/
+
+.links:hover {
+  background-color: rgb(68, 39, 148);
+  color: yellow;
+  border-bottom: 2px solid yellow;
+}
+
+/*-------------------content box----------------------*/
+
+#content {
+  background-color: rgba(62, 71, 78, 0.3); /*semi transparent*/
+  backdrop-filter: blur(10px);
+  height: 800px;
+  width: 96%;
+  border: 1px dashed white;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: space-evenly;
+}
+/*-------------class sub sections in contentbox----------------------------*/
+
+.contentbar {
+  height: 230px;
+  width: 98%;
+  border: 2px dashed wheat;
+  line-height: 38px;
+  text-indent: 14px; /*important---------------------*/
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-around;
+}
+/*------------3 subHeading in content box-----------------------------*/
+
+.contentHeading {
+  width: 100%;
+  height: 25px;
+}
+/*--------------horizontal ruler--------------------------*/
+
+hr {
+  height: 2px;
+  background-color: antiquewhite;
+  border: none;
+}
+
+/*-----------image container-----------------------------*/
+
+.img {
+  height: 150px;
+  width: 108px;
+  background-color: transparent;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 4px;
+  border: 1px solid wheat;
+  cursor: pointer;
+  outline: 1.5px solid rgb(241, 237, 229); /* just like border------------ */
+  outline-offset: 4px; /* outline spacing --------------------  */
+}
+
+/*------------image container hover----------------------------*/
+
+.img:hover {
+  border: 1px solid rgb(243, 0, 142);
+  
+}
+
+/*-----------------------------Albums  images--------------------------------------*/
+
+#album1 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/Lil-Yachty-Lil-Boat-mixtape.jpg?w=1024");
+}
+#album2 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/PIL-Metal-Box.jpg?w=1024");
+}
+#album3 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2020/12/Phoebe-Bridgers-Punisher.jpg?w=1000");
+}
+#album4 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/Offset-Set-It-Off-.jpg?w=1024");
+}
+#album5 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/07/slayer-reign-in-blood.jpg?w=1024");
+}
+#album6 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/Lauryn-Hil-Miseducation.jpg?w=1024");
+}
+#album7 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/Ani-DiFranco-Up-Up-Up-Up-Up-Up.jpg?w=1024");
+}
+#album8 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/Silkk-the-shocker-Charge-It-2-da-Game-copy.jpg?w=1000");
+}
+#album9 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/frank-ocean-blonde.jpg?w=1024");
+}
+#album10 {
+  background-image: url("https://www.rollingstone.com/wp-content/uploads/2024/06/Shakira-Donde-Estan-Los-Ladrones.jpg?w=1024");
+}
+
+/*----------------------------songs  images-------------------------------------*/
+#song1 {
+  background-image: url("https://charts-static.billboard.com/img/2025/02/alexwarren-y4h-ordinary-jb8-180x180.jpg");
+}
+#song2 {
+  background-image: url("https://charts-static.billboard.com/img/2025/07/huntrx-000-golden-ozh-180x180.jpg");
+}
+#song3 {
+  background-image: url("https://charts-static.billboard.com/img/2024/08/lady-gaga-p9u-diewithasmile-6og-180x180.jpg");
+}
+#song4 {
+  background-image: url("https://charts-static.billboard.com/img/2024/02/bensonboone-o55-beautifulthings-vvt-180x180.jpg");
+}
+#song5 {
+  background-image: url("https://charts-static.billboard.com/img/2024/10/leonthomas-y3w-mutt-ch5-180x180.jpg");
+}
+#song6 {
+  background-image: url("https://charts-static.billboard.com/img/2009/04/drake-bg5-180x180.jpg");
+}
+#song7 {
+  background-image: url("https://charts-static.billboard.com/img/2024/10/rose-y0t-apt-kne-180x180.jpg");
+}
+#song8 {
+  background-image: url("https://charts-static.billboard.com/img/2019/01/shaboozey-2wm-180x180.jpg");
+}
+#song9 {
+  background-image: url("https://charts-static.billboard.com/img/2024/11/maxmcnown-0ht-bettermeforyoubrowneyes-h8h-180x180.jpg");
+}
+#song10 {
+  background-image: url("https://charts-static.billboard.com/img/2025/07/faheemabdullah-000-saiyaarafromsaiyaara-r0w-180x180.jpg");
+}
+
+/*--------------------------------artists images-------------------------*/
+#artist1 {
+  background-image: url("https://www.pinkvilla.com/images/2024-01/1706627223_diljit-dosanjh.jpg");
+}
+#artist2 {
+  background-image: url("https://www.pinkvilla.com/images/2024-01/1706628940_yo-yo-honey-singh.jpg");
+}
+#artist3 {
+  background-image: url("https://charts-static.billboard.com/img/2015/09/travis-scott-key-artistchart-h8c-180x180.jpg");
+}
+#artist4 {
+  background-image: url("https://charts-static.billboard.com/img/2006/12/taylor-swift-vug-artistchart-ko8-180x180.jpg");
+}
+#artist5 {
+  background-image: url("https://charts-static.billboard.com/img/2013/12/the-weeknd-jlk-artistchart-qvt-180x180.jpg");
+}
+#artist6 {
+  background-image: url("https://charts-static.billboard.com/img/1975/12/fleetwood-mac-z28-artistchart-zov-180x180.jpg");
+}
+#artist6 {
+  background-image: url("https://charts-static.billboard.com/img/2014/09/hozier-yf1-artistchart-z1b-180x180.jpg");
+}
+#artist7 {
+  background-image: url("https://charts-static.billboard.com/img/2024/05/mylessmith-w4f-artistchart-i8z-180x180.jpg");
+}
+#artist8 {
+  background-image: url("https://charts-static.billboard.com/img/2006/12/chris-brown-t69-artistchart-edt-180x180.jpg");
+}
+#artist9 {
+  background-image: url("https://charts-static.billboard.com/img/2020/03/jelly-roll-7m0-artistchart-5p8-180x180.jpg");
+}
+#artist10 {
+  background-image: url("https://charts-static.billboard.com/img/2003/12/coldplay-bm3-artistchart-1hl-180x180.jpg");
+}
+
+/*------------------footer----------------------------------*/
+
+#footer {
+  background-color: rgba(62, 71, 78, 0.3); /*semi transparent*/
+  backdrop-filter: blur(10px);
+  height: 70px;
+  width: 90%;
+  border: 1px dashed wheat;
+  font-size: 20px;
+  line-height: 60px;
+  text-align: center;
+  display: flex;
+  flex-direction: row;
+}
+#copy {
+  width: 70%;
+  height: 60px;
+  text-align: right;
+}
+#reg {
+  width: 30%;
+  height: 60px;
+  font-size: 2.5rem;
+  text-align: left;
+  line-height: 70px;
+}
